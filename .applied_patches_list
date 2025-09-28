@@ -1,0 +1,4 @@
+/media/czm/0daeb121-1cad-485c-b717-c91579536f4c/.dev/common_tools/buildroot-2025.02.4/package/bluez5_utils/0001-gdbus-define-MAX_INPUT-for-musl.patch
+/media/czm/0daeb121-1cad-485c-b717-c91579536f4c/.dev/common_tools/buildroot-2025.02.4/package/bluez5_utils/0002-Leave-config-files-writable-for-owner.patch
+/media/czm/0daeb121-1cad-485c-b717-c91579536f4c/.dev/common_tools/buildroot-2025.02.4/package/bluez5_utils/0003-input-fix-HID-compilation-w-o-HoG.patch
+/media/czm/0daeb121-1cad-485c-b717-c91579536f4c/.dev/common_tools/buildroot-2025.02.4/package/bluez5_utils/0004-input-fix-HoG-compilation-w-o-HID.patch
